@@ -1,5 +1,6 @@
 ARG uptime_kuma_from=ghcr.io/appjail-makejails/uptime_kuma
 ARG uptime_kuma_tag=latest
 
+OPTION container=boot
 OPTION overwrite=force
 OPTION from=${uptime_kuma_from}:${uptime_kuma_tag}
