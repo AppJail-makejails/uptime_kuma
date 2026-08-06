@@ -9,7 +9,7 @@ if [ "$1" = "uptime-kuma" ]; then
 
     create_user
 
-    chown -R noroot:noroot /var/db/uptime-kuma
+    change_owner /var/db/uptime-kuma
 
     set -- su-exec noroot node server/server.js "$@"
 fi
