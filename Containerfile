@@ -14,7 +14,7 @@ LABEL org.opencontainers.image.title="Uptime Kuma" \
 RUN set -xe; \
     \
     pkg update; \
-    pkg install -U uptime-kuma; \
+    pkg install uptime-kuma; \
     \
     if [ -z "${NO_PKGCLEAN}" ]; then \
         pkg clean -a; \
