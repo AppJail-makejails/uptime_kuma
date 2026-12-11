@@ -17,7 +17,7 @@ Features include:
 - Proxy support
 - 2FA support
 
-<img src="https://camo.githubusercontent.com/de2d88ef868da1a51d23cf7c6479b6a6a0482f7617bc9f1669be61d16db0b374/68747470733a2f2f757074696d652e6b756d612e7065742f696d672f69636f6e2e737667" width="30%" height="auto" alt="Uptime Kuma logo">
+<img src="https://raw.githubusercontent.com/louislam/uptime-kuma/master/public/icon.svg" width="30%" height="auto" alt="Uptime Kuma logo">
 
 ## How to use this Makejail
 
